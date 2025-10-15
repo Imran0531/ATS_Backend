@@ -1,0 +1,84 @@
+accounting
+adobe xd
+agile
+angular
+api design
+ansible
+aws
+bash
+business analysis
+c#
+c++
+communication skills
+content marketing
+confluence
+cypress
+data analysis
+data visualization
+data visualization tools
+deep learning
+docker
+django
+email marketing
+express
+figma
+finance
+flask
+graphql
+git
+github
+gitlab
+google analytics
+html
+integration testing
+java
+jira
+javascript
+jenkins
+keras
+krita
+kubernetes
+leadership
+linux
+machine learning
+marketing strategy
+matplotlib
+microservices
+mocha
+node.js
+nlp
+oauth
+password management
+pandas
+powershell
+presentation skills
+problem solving
+project management
+prototype design
+python
+react
+requirement gathering
+rest api
+salesforce
+sass
+scrum
+scikit-learn
+selenium
+sketch
+social media marketing
+sql
+stakeholder management
+system design
+tableau
+tensorflow
+team management
+time management
+typescript
+ui design
+ux design
+user research
+user testing
+vue.js
+wallet management
+wireframing
+

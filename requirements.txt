@@ -1,0 +1,13 @@
+flask
+flask_sqlalchemy
+flask_cors
+pymysql
+sentence-transformers
+torch
+pdfplumber
+python-docx
+pillow
+pytesseract
+spacy
+scikit-learn
+ 
